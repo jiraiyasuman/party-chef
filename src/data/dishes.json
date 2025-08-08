@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Tandoori Chicken",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "description": "Tandoori chicken is a dish made from chicken marinated...",
+    "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png\",\n12 \"isRecommendedForMealSuggestion\": true",
+    "category": "North Indian",
+    "ingredients": [
+      { "item": "Chicken", "quantity": "1 Kg" },
+      { "item": "Yogurt", "quantity": "200 ml" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dal Makhni",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Dal makhni is an Indian dish originating...",
+    "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png\",\n12 \"isRecommendedForMealSuggestion\": true",
+    "category": "North Indian",
+    "ingredients": [
+      { "item": "Black lentils", "quantity": "250 g" },
+      { "item": "Butter", "quantity": "100 g" }
+    ]
+  }
+]
